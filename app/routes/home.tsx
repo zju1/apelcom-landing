@@ -1028,7 +1028,7 @@ export default function Home() {
                   <span>@apel_commerce</span>
                 </a>
                 <a
-                  href="https://t.me/alfayzullaev"
+                  href="https://t.me/apel_commerce"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 text-gray-400 hover:text-white transition-colors group"
